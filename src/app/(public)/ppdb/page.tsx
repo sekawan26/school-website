@@ -24,7 +24,7 @@ export default async function PpdbPage() {
           <div className="bg-green-50 border border-green-200 rounded-xl p-6">
             <h3 className="font-semibold text-green-900">Persyaratan</h3>
             <ul className="list-disc list-inside text-sm text-slate-700 mt-3 space-y-1">
-              <li>Lulusan SD/MI sederajat</li>
+              <li>Lulusan SMP/MTs sederajat</li>
               <li>Foto copy ijazah / SKL</li>
               <li>Foto copy akta kelahiran</li>
               <li>Foto copy KK & KTP orang tua</li>

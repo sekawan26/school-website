@@ -22,7 +22,7 @@ export function PublicFooter(props: Props) {
             <div className="font-bold text-white">{props.schoolName}</div>
           </div>
           <p className="text-sm text-slate-400">
-            Madrasah Tsanawiyah Muhammadiyah berkomitmen mencetak generasi
+            Madrasah Aliyah Muhammadiyah berkomitmen mencetak generasi
             berakhlak mulia, berprestasi, dan berwawasan global.
           </p>
         </div>

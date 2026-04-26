@@ -62,7 +62,7 @@ export function AdmissionForm({ programs }: { programs: Program[] }) {
         <Field name="phone" label="No. HP / WA" required />
         <Field name="email" label="Email" type="email" />
       </div>
-      <Field name="previousSchool" label="Asal SD/MI" required />
+      <Field name="previousSchool" label="Asal SMP/MTs" required />
       <div className="grid sm:grid-cols-2 gap-4">
         <Field name="parentName" label="Nama Orang Tua/Wali" required />
         <Field name="parentPhone" label="No. HP Orang Tua" required />

@@ -30,7 +30,7 @@ export function PublicHeader({ schoolName }: { schoolName: string }) {
             <div className="leading-tight">
               <div className="font-bold text-slate-900">{schoolName}</div>
               <div className="text-xs text-slate-500">
-                Madrasah Tsanawiyah Muhammadiyah
+                Madrasah Aliyah Muhammadiyah
               </div>
             </div>
           </Link>

@@ -15,11 +15,11 @@ export default async function LoginPage() {
             M
           </div>
           <h1 className="text-2xl font-bold text-slate-900 mt-3">Admin Dashboard</h1>
-          <p className="text-sm text-slate-500">MTsM 1 Banjaranyar</p>
+          <p className="text-sm text-slate-500">MAM 2 Banjaranyar</p>
         </div>
         <LoginForm />
         <div className="mt-6 text-xs text-center text-slate-500 border-t pt-4">
-          Default: admin@mtsm1banjaranyar.sch.id / admin123
+          Default: admin@mam2banjaranyar.sch.id / admin123
         </div>
       </div>
     </div>

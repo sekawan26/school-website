@@ -56,7 +56,7 @@ export function AdminSidebar({
           <Link href="/admin" className="flex items-center gap-3">
             <div className="h-9 w-9 rounded-full bg-green-600 text-white grid place-items-center font-bold">M</div>
             <div className="leading-tight">
-              <div className="font-bold text-white text-sm">MTsM 1 Banjaranyar</div>
+              <div className="font-bold text-white text-sm">MAM 2 Banjaranyar</div>
               <div className="text-xs text-slate-400">Admin Panel</div>
             </div>
           </Link>

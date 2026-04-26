@@ -9,11 +9,11 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: "MTsM 1 Banjaranyar",
-    template: "%s | MTsM 1 Banjaranyar",
+    default: "MAM 2 Banjaranyar",
+    template: "%s | MAM 2 Banjaranyar",
   },
   description:
-    "Website resmi MTsM 1 Banjaranyar — Madrasah Tsanawiyah Muhammadiyah yang berkomitmen mencetak generasi berakhlak mulia, berprestasi, dan berwawasan global.",
+    "Website resmi MAM 2 Banjaranyar — Madrasah Aliyah Muhammadiyah yang berkomitmen mencetak generasi berakhlak mulia, berprestasi, dan berwawasan global.",
 };
 
 export default function RootLayout({

@@ -2,6 +2,10 @@ import { PublicHeader } from "@/components/PublicHeader";
 import { PublicFooter } from "@/components/PublicFooter";
 import { getSchoolProfile } from "@/lib/school";
 
+// Konten halaman publik diambil dari database (CMS), jadi render dinamis
+// supaya konten selalu up-to-date dan build tidak butuh akses DB.
+export const dynamic = "force-dynamic";
+
 export default async function PublicLayout({
   children,
 }: {
